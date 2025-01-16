@@ -1,3 +1,5 @@
-Welcome, here you find all the relevant info:
+Välkommen, här hittar du all relevant information
+
+[rapportera sjukdom, vab eller semester](SjukVabSemester)
 
 
