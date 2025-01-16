@@ -1,1 +1,1 @@
-[# Startsida]()
+#[Startsida](wiki)
