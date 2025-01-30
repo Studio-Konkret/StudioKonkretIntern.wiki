@@ -1,5 +1,6 @@
 Välkommen, här hittar du all relevant information
 
+
 [Rapportera sjukdom, vab eller semester](Sjuk-VAB-Semester)
 
-
+[Här](https://discord.gg/6F35WG5c) hittar ni vår discord kanal
